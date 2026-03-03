@@ -1,0 +1,50 @@
+{
+  "name": "cdc-export-service",
+  "version": "1.0.0",
+  "description": "Production-ready incremental export system with Change Data Capture (CDC)",
+  "main": "dist/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HarshithaKovvuri17/cdc-export-service.git"
+  },
+  "keywords": [
+    "cdc",
+    "export",
+    "data-pipeline"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/HarshithaKovvuri17/cdc-export-service/issues"
+  },
+  "homepage": "https://github.com/HarshithaKovvuri17/cdc-export-service#readme",
+  "scripts": {
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "jest --forceExit --detectOpenHandles",
+    "test:coverage": "jest --coverage --forceExit --detectOpenHandles"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.4.1",
+    "dotenv": "^16.3.1",
+    "express": "^4.22.1",
+    "json2csv": "^6.0.0-alpha.2",
+    "pg": "^8.19.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.16.0",
+    "@types/supertest": "^6.0.2",
+    "@types/uuid": "^10.0.0",
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
