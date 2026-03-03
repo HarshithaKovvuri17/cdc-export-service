@@ -63,13 +63,31 @@ cdc-export-service/
 │
 ├── src/
 │   ├── database/
+│   │   └── config.ts
+│   │
 │   ├── routes/
+│   │   ├── exports.ts
+│   │   └── health.ts
+│   │
 │   ├── services/
+│   │   ├── exportService.ts
+│   │   └── watermarkService.ts
+│   │
 │   ├── logger.ts
 │   └── index.ts
 │
 ├── seeds/
+│   ├── 01_schema.sql
+│   └── 02_seed.sql
+│
 ├── tests/
+│   ├── integration/
+│       └── watermarkService.ts
+│   └── unit/
+│       ├── exportService.test.ts
+│       ├── logger.test.ts
+│       └── watermarkService.test.js 
+│
 ├── output/
 ├── Dockerfile
 ├── docker-compose.yml
