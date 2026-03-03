@@ -58,7 +58,7 @@ Each consumer has an independent watermark to prevent:
 ---
 
 # 📂 Project Structure
-
+```
 cdc-export-service/
 │
 ├── src/
@@ -93,7 +93,7 @@ cdc-export-service/
 ├── docker-compose.yml
 ├── package.json
 └── README.md
-
+```
 ---
 
 # 🗄 Database Schema
